@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body{
+            font-family: Verdana, Geneva, sans-serif;
+        }
+        .container{
+            margin: 0 auto;
+            width: 500px;
+        }
+        .list{
+            display: flex;
+            flex-direction: column;
+        }
+
+        .list__controls{
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            font-size: 22px;
+            border-bottom: 1px solid #ddd;
+            padding: 8px 0;
+        }
+
+        h3{
+            margin: 0;
+            margin-block: 0;
+        }
+
+        .list__badge {
+            color: green;
+            border: 1px solid green;
+            border-radius: 12px;
+            padding: 4px;
+            font-size: 14px;
+        }
+
+        .list__height{
+            height: 400px
+        }
+
+        .list__scrollbox{
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        .list-item{
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            align-items: center;
+            /*height: 70px;*/
+            gap: 16px;
+            padding: 8px 8px 8px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .list-item__inner{
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-auto-columns: 1fr;
+        }
+
+        .list-item__content{
+            grid-column-end: span 12;
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            gap: 4px;
+            padding: 16px 0;
+        }
+
+        .list-item__content p{
+            padding: 0;
+            margin: 0;
+            font-size: 18px;
+            line-height: 20px;
+        }
+
+        .list-item__content small{
+            padding: 0;
+            margin: 0;
+            width: unset;
+            line-height: 18px;
+            font-size: 16px;
+        }
+
+        .list-item__avatar{
+            background-color: lightblue;
+            font-weight: bold;
+            font-size: 22px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            height: 64px;
+            width: 64px;
+            aspect-ratio: 1;
+        }
+
+        .truncate {
+            white-space: nowrap;
+            overflow: hidden;
+            max-width: 100%;
+            text-overflow: ellipsis;
+            display: block;
+            /*min-width: 0;*/
+            /*flex: 1 1 auto;*/
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="list">
+
+        <div class="list__controls">
+            <h3>Children header</h3>
+            <div class="list__badge">You are sick</div>
+        </div>
+
+        <div class="list__height">
+            <div role="list" class="list__scrollbox">
+
+                <div class="list-item" role="listitem">
+                    <div class="list-item__inner">
+                        <div class="list-item__content">
+                            <p class="truncate">Item 1 this is it </p>
+                            <small class="truncate">Description for item 1  Item t</small>
+                        </div>
+                    </div>
+                    <div class="list-item__avatar">
+                        Z
+                    </div>
+                </div>
+
+                <div class="list-item" role="listitem">
+                    <div class="list-item__inner">
+                        <div class="list-item__content">
+                            <p class="truncate">Item 1 this is it Item 1 this is it Item 1 this is it Item 1 ion for item 1  Item 1 this is it It this is it</p>
+                            <small class="truncate">Description for item 1  Item 1 this is it It ion for item 1  Item 1 this is it Item 1 this is it</small>
+                        </div>
+                    </div>
+                    <div class="list-item__avatar">
+                        Z
+                    </div>
+                </div>
+
+
+
+            </div>
+
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
+
+
